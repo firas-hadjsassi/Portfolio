@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="mw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00758F"/>
+      <stop offset="100%" stop-color="#00546B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#mw-bg)"/>
+  <!-- Cylindre de base de données -->
+  <ellipse cx="26" cy="21" rx="13" ry="5" fill="#FFFFFF" opacity="0.95"/>
+  <path d="M13 21v12c0 2.76 5.82 5 13 5s13-2.24 13-5V21" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  <path d="M13 33v10c0 2.76 5.82 5 13 5 3.1 0 5.95-.42 8.2-1.12" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Roue crantée / Workbench orange MySQL -->
+  <circle cx="44" cy="43" r="10.5" fill="#F29111"/>
+  <circle cx="44" cy="43" r="4.2" fill="#00546B"/>
+  <path d="M44 30v3.5M44 52.5V56M31 43h3.5M53.5 43H57M34.8 33.8l2.5 2.5M50.7 49.7l2.5 2.5M53.2 33.8l-2.5 2.5M37.3 49.7l-2.5 2.5" stroke="#F29111" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

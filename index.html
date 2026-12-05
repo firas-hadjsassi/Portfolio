@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Firas Hadj Sassi — Étudiant en 3ème année Licence en Informatique de Gestion à la FSEGS, Développeur Web et Logiciel Full-Stack.">
+  <meta name="author" content="Firas Hadj Sassi">
+  <meta name="theme-color" content="#09090B">
+
+  <title>Firas Hadj Sassi — Développeur Web &amp; Logiciel | Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Lien d'évitement pour la navigation clavier -->
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- Barre de progression de lecture -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVBAR
+  ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#accueil" class="navbar__logo" aria-label="FIRAS.DEV — Retour à l'accueil">
+        <span class="navbar__logo-bracket">&lt;</span>FIRAS<span class="navbar__logo-dot">.</span>DEV<span class="navbar__logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="navbar__nav" id="nav-menu" aria-label="Navigation principale">
+        <ul class="navbar__list">
+          <li><a href="#accueil" class="navbar__link active">Accueil</a></li>
+          <li><a href="#apropos" class="navbar__link">À propos</a></li>
+          <li><a href="#competences" class="navbar__link">Compétences</a></li>
+          <li><a href="#projets" class="navbar__link">Projets</a></li>
+          <li><a href="#experience" class="navbar__link">Expérience</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+
+        <!-- Actions visibles dans le tiroir mobile -->
+        <div class="navbar__mobile-actions">
+          <a href="assets/cv/CV-Firas-Hadj-Sassi.pdf" class="btn btn--primary btn--sm" download>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Télécharger le CV
+          </a>
+        </div>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Ouvrir la palette de commandes (Ctrl+K)" title="Navigation rapide (Ctrl+K)">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <a href="assets/cv/CV-Firas-Hadj-Sassi.pdf" class="btn btn--outline btn--sm navbar__cv-btn" download>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>CV</span>
+        </a>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Basculer entre le mode sombre et le mode clair" aria-pressed="false" title="Changer le thème">
+          <!-- Icône Soleil (affichée en mode sombre) -->
+          <svg class="icon theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <!-- Icône Lune (affichée en mode clair) -->
+          <svg class="icon theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="hamburger" id="hamburger" aria-label="Ouvrir le menu de navigation" aria-controls="nav-menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================= -->
+    <section class="hero" id="accueil" aria-label="Présentation">
+      <!-- Effets lumineux d'arrière-plan -->
+      <div class="hero__bg-glow hero__bg-glow--cyan" aria-hidden="true"></div>
+      <div class="hero__bg-glow hero__bg-glow--violet" aria-hidden="true"></div>
+      <div class="hero__grid-pattern" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <!-- Colonne gauche : contenu textuel -->
+        <div class="hero__content reveal">
+          <div class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            <span>Disponible pour opportunités de stage</span>
+          </div>
+
+          <h1 class="hero__title">
+            Salut, je suis <span class="text-gradient">Firas Hadj Sassi</span>
+          </h1>
+
+          <p class="hero__subtitle" aria-live="polite">
+            <span class="hero__subtitle-prefix">&gt;_</span>
+            <span id="typed-role">Étudiant en Informatique de Gestion | Développeur Web</span>
+            <span class="hero__cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero__description">
+            Étudiant en 3<sup>ème</sup> année Licence en Informatique de Gestion à la <strong>FSEGS</strong>, je conçois des applications web modernes et des solutions logicielles fiables, pensées pour la performance et l'expérience utilisateur.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projets" class="btn btn--primary">
+              <span>Découvrir mes projets</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="assets/cv/CV-Firas-Hadj-Sassi.pdf" class="btn btn--outline" download>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Télécharger mon CV</span>
+            </a>
+          </div>
+
+          <div class="hero__socials" aria-label="Réseaux professionnels">
+            <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Profil GitHub de Firas Hadj Sassi">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/firas-hadj-sassi" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Profil LinkedIn de Firas Hadj Sassi">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonne droite : fenêtre de code & badges flottants -->
+        <div class="hero__visual reveal reveal--delay-1" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-window__header">
+              <div class="code-window__dots">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <span class="code-window__filename">developer.profile.js</span>
+              <span class="code-window__lang">JS</span>
+            </div>
+            <pre class="code-window__body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> <span class="c-op">=</span> <span class="c-brace">{</span>
+  <span class="c-prop">name</span>: <span class="c-str">'Firas Hadj Sassi'</span>,
+  <span class="c-prop">education</span>: <span class="c-str">'3ème Licence Info. de Gestion'</span>,
+  <span class="c-prop">university</span>: <span class="c-str">'FSEGS — Sfax'</span>,
+  <span class="c-prop">focus</span>: [<span class="c-str">'Web'</span>, <span class="c-str">'Full-Stack'</span>, <span class="c-str">'Logiciel'</span>],
+  <span class="c-prop">stack</span>: <span class="c-brace">{</span>
+    <span class="c-prop">front</span>: [<span class="c-str">'React'</span>, <span class="c-str">'Angular'</span>, <span class="c-str">'JS'</span>],
+    <span class="c-prop">back</span>:  [<span class="c-str">'Node.js'</span>, <span class="c-str">'Spring Boot'</span>, <span class="c-str">'.NET'</span>],
+    <span class="c-prop">db</span>:    [<span class="c-str">'MySQL'</span>, <span class="c-str">'MongoDB'</span>]
+  <span class="c-brace">}</span>,
+  <span class="c-prop">seeking</span>: <span class="c-str">'Stage PFE'</span>
+<span class="c-brace">}</span>;</code></pre>
+            <div class="code-window__footer">
+              <span class="status-indicator"></span>
+              <span>Prêt pour de nouveaux défis</span>
+            </div>
+          </div>
+
+          <!-- Éléments flottants -->
+          <div class="floating-chip floating-chip--1">
+            <span class="floating-chip__dot floating-chip__dot--cyan"></span>
+            <span>React &amp; Angular</span>
+          </div>
+          <div class="floating-chip floating-chip--2">
+            <span class="floating-chip__dot floating-chip__dot--violet"></span>
+            <span>Spring Boot · Node.js</span>
+          </div>
+          <div class="floating-chip floating-chip--3">
+            <span class="floating-chip__dot floating-chip__dot--emerald"></span>
+            <span>Full-Stack Dev</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#apropos" class="hero__scroll-indicator" aria-label="Défiler vers la section À propos">
+        <span class="hero__scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION — BENTO GRID MODERNE
+    ========================================================= -->
+    <section class="section section--alt" id="apropos" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">01 // À propos</span>
+          <h2 class="section__title" id="about-title">À propos de moi</h2>
+          <p class="section__subtitle">Parcours académique, approche technique et objectifs professionnels en un coup d'œil.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Tuile 1 (Large) : Présentation professionnelle -->
+          <article class="bento-card bento-card--bio spotlight-card reveal">
+            <div class="bento-card__eyebrow">Profil &amp; Vision</div>
+            <h3 class="bento-card__heading">Concevoir des applications web utiles, propres et évolutives</h3>
+            <p class="bento-card__text">
+              Je suis <strong>Firas Hadj Sassi</strong>, étudiant en 3<sup>ème</sup> année Licence en <strong>Informatique de Gestion</strong> à la <strong>FSEGS</strong> (Faculté des Sciences Économiques et de Gestion de Sfax).
+            </p>
+            <p class="bento-card__text">
+              J'apprécie autant le <strong>Front-End</strong> — pour créer des interfaces fluides et intuitives — que le <strong>Back-End</strong>, pour structurer des APIs fiables et des bases de données bien pensées. Curieux et rigoureux, je recherche actuellement un <strong>stage PFE</strong> pour contribuer à des projets concrets en équipe.
+            </p>
+          </article>
+
+          <!-- Tuile 2 : Disponibilité & Heure locale Sfax -->
+          <article class="bento-card bento-card--status spotlight-card reveal reveal--delay-1">
+            <div class="bento-card__eyebrow">Disponibilité</div>
+            <div class="bento-status__pill">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              <span>Ouvert au stage PFE</span>
+            </div>
+            <div class="bento-status__location">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span data-field="location">Sfax, Tunisie</span>
+            </div>
+            <div class="bento-status__clock">
+              <span class="bento-status__clock-label">Heure locale (GMT+1)</span>
+              <time id="local-time" class="bento-status__time">--:--</time>
+            </div>
+          </article>
+
+          <!-- Tuile 3 : Formation FSEGS -->
+          <article class="bento-card bento-card--edu spotlight-card reveal">
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <div class="bento-card__eyebrow">Formation</div>
+            <h3 class="stat-card__value">3<sup>ème</sup> Année Licence</h3>
+            <p class="stat-card__label">Informatique de Gestion — FSEGS, Sfax</p>
+          </article>
+
+          <!-- Tuile 4 : Stack en défilement continu (Marquee) -->
+          <article class="bento-card bento-card--marquee spotlight-card reveal reveal--delay-1">
+            <div class="bento-card__eyebrow">Écosystème favori</div>
+            <h3 class="bento-card__subheading">Full-Stack Web &amp; Logiciel</h3>
+            <div class="tech-marquee" aria-label="Technologies principales">
+              <div class="tech-marquee__track">
+                <img src="assets/icons/skills/react.svg" alt="React" width="28" height="28">
+                <img src="assets/icons/skills/angularjs.svg" alt="Angular" width="28" height="28">
+                <img src="assets/icons/skills/nodejs.svg" alt="Node.js" width="28" height="28">
+                <img src="assets/icons/skills/spring.svg" alt="Spring Boot" width="28" height="28">
+                <img src="assets/icons/skills/csharp.svg" alt="C# / .NET" width="28" height="28">
+                <img src="assets/icons/skills/mysql.svg" alt="MySQL" width="28" height="28">
+                <img src="assets/icons/skills/mongodb.svg" alt="MongoDB" width="28" height="28">
+                <img src="assets/icons/skills/git.svg" alt="Git" width="28" height="28">
+                <!-- Duplication pour boucle fluide -->
+                <img src="assets/icons/skills/react.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/angularjs.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/nodejs.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/spring.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/csharp.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/mysql.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/mongodb.svg" alt="" aria-hidden="true" width="28" height="28">
+                <img src="assets/icons/skills/git.svg" alt="" aria-hidden="true" width="28" height="28">
+              </div>
+            </div>
+          </article>
+
+          <!-- Tuile 5 : Contact direct en 1 clic -->
+          <article class="bento-card bento-card--quick-contact spotlight-card reveal reveal--delay-2">
+            <div class="bento-card__eyebrow">Contact rapide</div>
+            <h3 class="bento-card__subheading">Échangeons sur votre projet</h3>
+            <button type="button" class="bento-copy-email" data-copy-email aria-label="Copier l'adresse e-mail hadjsassi.firas@gmail.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span data-field="email">hadjsassi.firas@gmail.com</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION
+    ========================================================= -->
+    <section class="section" id="competences" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">02 // Compétences</span>
+          <h2 class="section__title" id="skills-title">Compétences techniques</h2>
+          <p class="section__subtitle">Les langages, frameworks, bases de données et outils que j'utilise dans mes projets.</p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Catégorie : Frontend -->
+          <article class="skill-category reveal">
+            <header class="skill-category__header">
+              <div class="skill-category__icon skill-category__icon--cyan" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category__title">Frontend</h3>
+                <p class="skill-category__desc">Interfaces modernes et responsives</p>
+              </div>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--html" aria-hidden="true">
+                  <img src="assets/icons/skills/html5.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">HTML5</span>
+                <span class="skill-pill__level">Sémantique</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--css" aria-hidden="true">
+                  <img src="assets/icons/skills/css3.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">CSS3</span>
+                <span class="skill-pill__level">Flex / Grid</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--js" aria-hidden="true">
+                  <img src="assets/icons/skills/javascript.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">JavaScript</span>
+                <span class="skill-pill__level">ES6+</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--react" aria-hidden="true">
+                  <img src="assets/icons/skills/react.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">React.js</span>
+                <span class="skill-pill__level">SPA / Hooks</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--angular" aria-hidden="true">
+                  <img src="assets/icons/skills/angularjs.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Angular</span>
+                <span class="skill-pill__level">TypeScript</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Catégorie : Backend -->
+          <article class="skill-category reveal reveal--delay-1">
+            <header class="skill-category__header">
+              <div class="skill-category__icon skill-category__icon--violet" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                  <line x1="6" y1="6" x2="6.01" y2="6"/>
+                  <line x1="6" y1="18" x2="6.01" y2="18"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category__title">Backend</h3>
+                <p class="skill-category__desc">APIs REST et logique métier</p>
+              </div>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--node" aria-hidden="true">
+                  <img src="assets/icons/skills/nodejs.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Node.js</span>
+                <span class="skill-pill__level">Runtime JS</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--express" aria-hidden="true">
+                  <img src="assets/icons/skills/express.svg" alt="" class="skill-pill__img skill-pill__img--invert-dark" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Express.js</span>
+                <span class="skill-pill__level">API REST</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--php" aria-hidden="true">
+                  <img src="assets/icons/skills/php.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">PHP</span>
+                <span class="skill-pill__level">Web Server</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--java" aria-hidden="true">
+                  <img src="assets/icons/skills/java.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Java</span>
+                <span class="skill-pill__level">POO</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--spring" aria-hidden="true">
+                  <img src="assets/icons/skills/spring.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Spring Boot</span>
+                <span class="skill-pill__level">Backend Java</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--dotnet" aria-hidden="true">
+                  <img src="assets/icons/skills/csharp.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">C# / .NET</span>
+                <span class="skill-pill__level">Applications</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Catégorie : Database -->
+          <article class="skill-category reveal">
+            <header class="skill-category__header">
+              <div class="skill-category__icon skill-category__icon--emerald" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category__title">Base de données</h3>
+                <p class="skill-category__desc">Modélisation SQL &amp; NoSQL</p>
+              </div>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--mysql" aria-hidden="true">
+                  <img src="assets/icons/skills/mysql.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">MySQL</span>
+                <span class="skill-pill__level">Relationnel</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--mongo" aria-hidden="true">
+                  <img src="assets/icons/skills/mongodb.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">MongoDB</span>
+                <span class="skill-pill__level">NoSQL</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Catégorie : Tools & Other -->
+          <article class="skill-category reveal reveal--delay-1">
+            <header class="skill-category__header">
+              <div class="skill-category__icon skill-category__icon--amber" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-category__title">Outils &amp; Environnement</h3>
+                <p class="skill-category__desc">Versioning, tests API et productivité</p>
+              </div>
+            </header>
+
+            <ul class="skill-list">
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--git" aria-hidden="true">
+                  <img src="assets/icons/skills/git.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Git</span>
+                <span class="skill-pill__level">Versioning</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--github" aria-hidden="true">
+                  <img src="assets/icons/skills/github.svg" alt="" class="skill-pill__img skill-pill__img--invert-dark" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">GitHub</span>
+                <span class="skill-pill__level">Collaboration</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--vscode" aria-hidden="true">
+                  <img src="assets/icons/skills/vscode.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">VS Code</span>
+                <span class="skill-pill__level">IDE</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--workbench" aria-hidden="true">
+                  <img src="assets/icons/skills/mysql-workbench.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">MySQL Workbench</span>
+                <span class="skill-pill__level">Modélisation</span>
+              </li>
+              <li class="skill-pill">
+                <span class="skill-pill__badge skill-pill__badge--postman" aria-hidden="true">
+                  <img src="assets/icons/skills/postman.svg" alt="" class="skill-pill__img" width="22" height="22" loading="lazy">
+                </span>
+                <span class="skill-pill__name">Postman</span>
+                <span class="skill-pill__level">Tests API</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+    ========================================================= -->
+    <section class="section section--alt" id="projets" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">03 // Réalisations</span>
+          <h2 class="section__title" id="projects-title">Mes projets</h2>
+          <p class="section__subtitle">Sélection de projets académiques et personnels illustrant mon approche Full-Stack.</p>
+        </div>
+
+        <!-- Filtres de projets -->
+        <div class="projects__filters reveal" role="tablist" aria-label="Filtrer les projets par catégorie">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="academique" role="tab" aria-selected="false">Académique</button>
+          <button type="button" class="filter-btn" data-filter="en-cours" role="tab" aria-selected="false">En développement</button>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+          <!-- Projet 1 : Gestion de sous-traitance -->
+          <article class="project-card spotlight-card reveal" data-category="fullstack">
+            <div class="project-card__media">
+              <img src="assets/images/project-sous-traitance.svg" alt="Illustration de l'application Gestion de sous-traitance" loading="lazy" width="600" height="360">
+              <span class="project-card__status project-card__status--done">Application Web</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Gestion de sous-traitance</h3>
+              <p class="project-card__desc">
+                Application web complète permettant de gérer les fournisseurs, les fiches de sous-traitance et le suivi des opérations associées avec une architecture MERN.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies utilisées">
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-case-study="sous-traitance">
+                  <span>Étude de cas</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </button>
+                <!-- À MODIFIER : lien exact du dépôt GitHub -->
+                <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm" aria-label="Code source GitHub — Gestion de sous-traitance">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 : Gestion des stages -->
+          <article class="project-card spotlight-card reveal reveal--delay-1" data-category="fullstack academique">
+            <div class="project-card__media">
+              <img src="assets/images/project-stages.svg" alt="Illustration de l'application Gestion des stages — Projet DevTec" loading="lazy" width="600" height="360">
+              <span class="project-card__status project-card__status--academic">Projet DevTec</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Gestion des stages</h3>
+              <p class="project-card__desc">
+                Projet académique DevTec : plateforme de gestion des stages, des candidatures, des conventions et des différents acteurs (étudiants, encadrants, administration).
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies utilisées">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>React.js</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-case-study="stages">
+                  <span>Étude de cas</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </button>
+                <!-- À MODIFIER : lien exact du dépôt GitHub -->
+                <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm" aria-label="Code source GitHub — Gestion des stages">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 : StockFlow -->
+          <article class="project-card spotlight-card reveal reveal--delay-2" data-category="fullstack en-cours">
+            <div class="project-card__media">
+              <img src="assets/images/project-stockflow.svg" alt="Illustration de l'application StockFlow" loading="lazy" width="600" height="360">
+              <span class="project-card__status project-card__status--wip">
+                <span class="status-dot-wip" aria-hidden="true"></span>
+                En développement
+              </span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">StockFlow</h3>
+              <p class="project-card__desc">
+                Application de gestion de stock conçue avec une interface moderne, le suivi des mouvements d'inventaire et des indicateurs de contrôle en temps réel.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies envisagées">
+                <li>C# / .NET</li>
+                <li>Angular</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm" data-case-study="stockflow">
+                  <span>Architecture</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </button>
+                <!-- À MODIFIER : lien exact du dépôt GitHub -->
+                <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm" aria-label="Code source GitHub — StockFlow">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!--
+            POUR AJOUTER UN NOUVEAU PROJET :
+            Dupliquez simplement un bloc <article class="project-card"> ci-dessus,
+            ajustez l'attribut data-category ("fullstack", "academique", "en-cours"),
+            l'image, le titre, la description, les badges et les liens.
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE & EDUCATION TIMELINE
+    ========================================================= -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">04 // Parcours</span>
+          <h2 class="section__title" id="experience-title">Expérience &amp; Formation</h2>
+          <p class="section__subtitle">Mon parcours universitaire à la FSEGS et mes expériences pratiques en développement.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Élément 1 : Parcours Universitaire FSEGS -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <!-- À MODIFIER : préciser vos années exactes -->
+                <span class="timeline__date">En cours — 3ème Année</span>
+                <span class="timeline__tag timeline__tag--edu">Formation</span>
+              </div>
+              <h3 class="timeline__title">Licence en Informatique de Gestion</h3>
+              <p class="timeline__org">FSEGS — Faculté des Sciences Économiques et de Gestion de Sfax</p>
+              <p class="timeline__desc">
+                Formation pluridisciplinaire alliant génie logiciel, développement web, systèmes d'information, bases de données relationnelles et gestion d'entreprise. Préparation active du Projet de Fin d'Études (PFE).
+              </p>
+            </div>
+          </article>
+
+          <!-- Élément 2 : Stage Développement Web MERN -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <!-- À MODIFIER : préciser la période exacte de votre stage -->
+                <span class="timeline__date">Période à compléter</span>
+                <span class="timeline__tag timeline__tag--exp">Stage</span>
+              </div>
+              <h3 class="timeline__title">Stage en Développement Web (Stack MERN)</h3>
+              <!-- À MODIFIER : ajouter le nom de l'organisme d'accueil -->
+              <p class="timeline__org">Organisme d'accueil à compléter</p>
+              <p class="timeline__desc">
+                Conception et développement d'une application web Full-Stack avec MongoDB, Express.js, React.js et Node.js. Mise en place d'APIs REST, gestion des données et intégration d'interfaces réactives.
+              </p>
+            </div>
+          </article>
+
+          <!-- Élément 3 : Projet Académique DevTec -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <!-- À MODIFIER : préciser le semestre / l'année -->
+                <span class="timeline__date">Projet Académique</span>
+                <span class="timeline__tag timeline__tag--proj">Académique</span>
+              </div>
+              <h3 class="timeline__title">Projet DevTec — Plateforme de Gestion des Stages</h3>
+              <p class="timeline__org">FSEGS — Travail d'ingénierie logicielle</p>
+              <p class="timeline__desc">
+                Réalisation d'une solution de gestion des stages (candidatures, conventions et rôles utilisateurs) reposant sur un back-end Java / Spring Boot, une interface React.js et une base de données MySQL.
+              </p>
+            </div>
+          </article>
+
+          <!-- Élément 4 : Projets & Veille Technique -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date">Continu</span>
+                <span class="timeline__tag timeline__tag--edu">Pratique</span>
+              </div>
+              <h3 class="timeline__title">Projets Personnels &amp; Approfondissement Full-Stack</h3>
+              <p class="timeline__org">GitHub &amp; Auto-formation</p>
+              <p class="timeline__desc">
+                Développement de projets pratiques (dont StockFlow avec C# / .NET et Angular), amélioration continue des bonnes pratiques de code, versioning Git/GitHub et tests d'APIs avec Postman.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+    ========================================================= -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">05 // Contact</span>
+          <h2 class="section__title" id="contact-title">Travaillons ensemble !</h2>
+          <p class="section__subtitle">
+            Vous recherchez un stagiaire PFE motivé ou souhaitez échanger autour d'un projet web ? N'hésitez pas à me contacter.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Colonne gauche : informations de contact -->
+          <div class="contact__info reveal">
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">E-mail</span>
+                <a href="mailto:hadjsassi.firas@gmail.com" class="contact-card__value" id="contact-email-link" data-field="email">
+                  hadjsassi.firas@gmail.com
+                </a>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-copy-email aria-label="Copier l'adresse e-mail" title="Copier l'e-mail">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">Téléphone</span>
+                <!-- À MODIFIER : remplacer par votre numéro de téléphone -->
+                <span class="contact-card__value" data-field="phone">+216 XX XXX XXX</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="contact-card__body">
+                <span class="contact-card__label">Localisation</span>
+                <!-- À MODIFIER si besoin -->
+                <span class="contact-card__value" data-field="location">Sfax, Tunisie</span>
+              </div>
+            </div>
+
+            <div class="contact__socials">
+              <a href="https://linkedin.com/in/firas-hadj-sassi" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Colonne droite : formulaire de contact avec validation JS -->
+          <form class="contact-form reveal reveal--delay-1" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Nom complet <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Ex. Amine Ben Ali" autocomplete="name" required aria-describedby="name-error">
+                <span class="form-error" id="name-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Adresse e-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="exemple@domaine.com" autocomplete="email" required aria-describedby="email-error">
+                <span class="form-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Sujet <span aria-hidden="true">*</span></label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Ex. Opportunité de stage PFE" required aria-describedby="subject-error">
+              <span class="form-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="Décrivez votre besoin, votre projet ou votre opportunité..." required aria-describedby="message-error"></textarea>
+              <span class="form-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">
+                <span>Envoyer le message</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Retour d'état du formulaire (honnête : ne prétend pas envoyer sans service configuré) -->
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Firas Hadj Sassi. Tous droits réservés.</p>
+
+      <div class="footer__links">
+        <a href="https://github.com/Firas487-cmd" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/firas-hadj-sassi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#accueil" class="footer__top-link" id="footer-top-btn">
+          <span>Retour en haut</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"/>
+            <polyline points="5 12 12 5 19 12"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bouton flottant retour en haut -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Retour en haut de la page" title="Retour en haut">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- Modale Étude de Cas (Interactive Case Study) -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div>
+          <span class="modal-badge" id="modal-badge"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </header>
+      <div class="modal-body" id="modal-body"></div>
+      <footer class="modal-footer" id="modal-footer"></footer>
+    </div>
+  </div>
+
+  <!-- Palette de commandes (Ctrl+K) -->
+  <div class="modal-backdrop" id="cmd-palette" role="dialog" aria-modal="true" aria-label="Navigation rapide" hidden>
+    <div class="cmd-dialog">
+      <div class="cmd-search">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="cmd-input" class="cmd-input" placeholder="Aller à une section ou lancer une action..." autocomplete="off">
+        <kbd class="cmd-esc">ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Toast de notification (copie d'e-mail, etc.) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Script principal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
